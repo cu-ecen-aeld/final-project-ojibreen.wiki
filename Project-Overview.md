@@ -1,40 +1,48 @@
 # Overview
 
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+The goal of this project will be to apply the Buildroot and Linux systems knowledge gained throughout the semester. The work done on this final project will attempt to implement an ADS-B (Automatic Dependent Surveillance Broadcast) receiver using Linux and SDR (Software Defined Radio) technology. This project will have two major components:
+
+1. A Linux-powered hardware device with a connected antenna for receiving ADS-B signals from passing aircraft, as well as the required open-source software for streaming the raw ADS-B signals over TCP.
+2. A client program capable of connecting to the hardware device over TCP to decode raw ADS-B signals and display meaningful information to the user, such as aircraft callsign, altitude, heading, and velocity.
+
+The following block diagram depicts the setup:
 
 # Target Build System
 
-TBD: Mention whether you plan to use buildroot or Yocto.
+Buildroot
 
 # Hardware Platform
 
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+This project will ultimately target a Raspberry Pi 4 64-bit hardware device and RTL-SDR USB dongle with connected antenna for receiving ADS-B signals. For initial development, QEMU emulation will be used in much the same way it was used throughout the course but modified to support required USB and RTL-SDR drivers. The Buildroot configuration will require additional packages to support both the hardware and emulated targets, including librtlsdr, libusb, and dump1090. Moreover, the QEMU target will require USB passthrough from the host to access a connected RTL-SDR device.
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 
 # Open source Projects Used
 
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+- librtlsdr: The required C library to access and process signals received from the RTL-SDR device. This library is also required by dump1090.
+- dump1090: An open-source program for connecting to an RTL-SDR device and streaming raw signals over TCP.
+- pyModeS: A Python library used to decode raw ADS-B signals.
+- Rich: A Python library that will be used to display decoded ADS-B information in a dynamically updated table display.
 
 # Previously Discussed Content
 
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+No previous assignment content will be used outside of the Buildroot and QEMU skills gained in the course.
 
 # New Content
 
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+A Python-based client program for connecting to a running TCP server hosted on the hardware device will be used as new content not previously discussed in the course.
 
 # Shared Material
 
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+Components from previous semesters will not be used, but the Buildroot repository structure used in previous assignments will be used as a basis for this project.
 
 # Source Code Organization
 
 TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot or Yocto Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-ojibreen](https://github.com/cu-ecen-aeld/final-project-ojibreen)
 
-ApplicationX code will be hosted in in a repository at [TBD]
+ApplicationX code will be hosted at [https://github.com/cu-ecen-aeld/assignments-3-and-later-ojibreen](https://github.com/cu-ecen-aeld/assignments-3-and-later-ojibreen)
 
 # Team Members
 
