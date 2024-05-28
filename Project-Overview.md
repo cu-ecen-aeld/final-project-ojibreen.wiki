@@ -46,5 +46,5 @@ Omar: Project developer.
 
 # Schedule Page
 
-TBD: Include link to shared schedule wiki page below.
+[Final Project Assignment Schedule](https://github.com/cu-ecen-aeld/final-project-ojibreen/wiki/Final-Project-Assignment-Schedule)
 
