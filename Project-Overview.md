@@ -17,7 +17,6 @@ This project will ultimately target a Raspberry Pi 4 64-bit hardware device and 
 
 # Open Source Projects Used
 
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 - librtlsdr: The required C library to access and process signals received from the RTL-SDR device. This library is also required by dump1090.
 - dump1090: An open-source program for connecting to an RTL-SDR device and streaming raw signals over TCP.
 - pyModeS: A Python library used to decode raw ADS-B signals.
@@ -37,9 +36,7 @@ Components from previous semesters will not be used, but the Buildroot repositor
 
 # Source Code Organization
 
-TBD: Modify the content below:
-
-Buildroot or Yocto Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-ojibreen](https://github.com/cu-ecen-aeld/final-project-ojibreen)
+Buildroot repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-ojibreen](https://github.com/cu-ecen-aeld/final-project-ojibreen)
 
 ApplicationX code will be hosted at [https://github.com/cu-ecen-aeld/assignments-3-and-later-ojibreen](https://github.com/cu-ecen-aeld/assignments-3-and-later-ojibreen)
 
