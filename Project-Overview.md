@@ -15,8 +15,7 @@ Buildroot
 
 This project will ultimately target a Raspberry Pi 4 64-bit hardware device and RTL-SDR USB dongle with connected antenna for receiving ADS-B signals. For initial development, QEMU emulation will be used in much the same way it was used throughout the course but modified to support required USB and RTL-SDR drivers. The Buildroot configuration will require additional packages to support both the hardware and emulated targets, including librtlsdr, libusb, and dump1090. Moreover, the QEMU target will require USB passthrough from the host to access a connected RTL-SDR device.
 
-
-# Open source Projects Used
+# Open Source Projects Used
 
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 - librtlsdr: The required C library to access and process signals received from the RTL-SDR device. This library is also required by dump1090.
