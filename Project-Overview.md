@@ -7,6 +7,8 @@ The goal of this project will be to apply the Buildroot and Linux systems knowle
 
 The following block diagram depicts the setup:
 
+![image](https://github.com/cu-ecen-aeld/final-project-ojibreen/assets/9868660/699d5321-ff17-4f25-aff4-823acf03ce56)
+
 # Target Build System
 
 Buildroot
