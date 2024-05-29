@@ -15,7 +15,7 @@ Buildroot
 
 # Hardware Platform
 
-This project will ultimately target a Raspberry Pi 4 64-bit hardware device and RTL-SDR USB dongle with connected antenna for receiving ADS-B signals. For initial development, QEMU emulation will be used in much the same way it was used throughout the course but modified to support required USB and RTL-SDR drivers. The Buildroot configuration will require additional packages to support both the hardware and emulated targets, including librtlsdr, libusb, and dump1090. Moreover, the QEMU target will require USB passthrough from the host to access a connected RTL-SDR device.
+This project will ultimately target a Raspberry Pi 4 64-bit hardware device and RTL-SDR USB dongle with connected antenna for receiving ADS-B signals. This board is supported by Buildroot, and is one of the recommended hardware platforms for this course. For initial development, QEMU emulation will be used in much the same way it was used throughout the course but modified to support required USB and RTL-SDR drivers. The Buildroot configuration will require additional packages to support both the hardware and emulated targets, including librtlsdr, libusb, and dump1090. Moreover, the QEMU target will require USB passthrough from the host to access a connected RTL-SDR device.
 
 # Open Source Projects Used
 
