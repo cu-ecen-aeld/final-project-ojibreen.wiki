@@ -1,6 +1,6 @@
 # Project Backlog
 
-| Target Milestone   | Status | Owner | Issue.                               |
+| Target Milestone   | Status | Owner | Issue                                |
 | ------------------ | ------- | ----- | ----------------------------------- |
 | Sprint 1           |   ❌    |  OJ   | [Update QEMU image for final project](https://github.com/cu-ecen-aeld/final-project-ojibreen/issues/1) |
 | Sprint 2           |   ❌    |  OJ   | [Develop Python Client application](https://github.com/cu-ecen-aeld/final-project-ojibreen/issues/2)   |
