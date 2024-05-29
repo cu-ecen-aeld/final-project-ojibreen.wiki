@@ -44,7 +44,7 @@ ApplicationX code will be hosted at [https://github.com/cu-ecen-aeld/assignments
 
 # Team Members
 
-Omar: Project developer.
+I will be taking on this project on my own and will be the primary developer.
 
 # Schedule Page
 
