@@ -8,7 +8,7 @@
 
 
 ### Status Legend
-❌ Not started
-✔️ Complete
-➕ In-progress
-🔴 Blocked 
+❌ Not started 
+✔️ Complete 
+➕ In-progress 
+🔴 Blocked  
