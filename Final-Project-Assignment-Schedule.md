@@ -1,1 +1,8 @@
-Final project schedule will go here.
+# Project Backlog
+
+| Target Milestone   | Status | Owner | Issue Link                |
+| ------------------- ------- | ----- | ------------------------- |
+| Sprint 1.          |   🔴   |.  OJ. |. Update Buildroot project |
+
+"
+
