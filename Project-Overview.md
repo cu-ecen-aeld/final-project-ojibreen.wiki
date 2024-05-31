@@ -15,7 +15,7 @@ Buildroot
 
 # Hardware Platform
 
-This project will target a Raspberry Pi 4 64-bit hardware device and RTL-SDR USB dongle with connected antenna for receiving ADS-B signals. This board is supported by Buildroot, and is one of the recommended hardware platforms for this course. The Buildroot configuration will require additional packages to support both the hardware and emulated targets, including librtlsdr, libusb, and dump1090.
+This project will target a Raspberry Pi 4 64-bit hardware device and RTL-SDR USB dongle with connected antenna for receiving ADS-B signals. This board is supported by Buildroot via a defconfig, and is one of the recommended hardware platforms for this course. The Buildroot configuration will require additional packages to support the target hardware, including librtlsdr, libusb, and dump1090. I own the target hardware, so the hardware will not need to be borrowed or purchased.
 
 # Open Source Projects Used
 
