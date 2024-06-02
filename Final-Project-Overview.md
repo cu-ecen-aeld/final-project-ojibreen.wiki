@@ -40,7 +40,7 @@ Components from previous semesters will not be used, but the Buildroot repositor
 
 Buildroot repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-ojibreen](https://github.com/cu-ecen-aeld/final-project-ojibreen)
 
-ApplicationX code will be hosted at [https://github.com/cu-ecen-aeld/assignments-3-and-later-ojibreen](https://github.com/cu-ecen-aeld/assignments-3-and-later-ojibreen)
+ApplicationX code will be hosted at [https://github.com/cu-ecen-aeld/final-project-ojibreen](https://github.com/cu-ecen-aeld/final-project-ojibreen)
 
 # Team Members
 
