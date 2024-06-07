@@ -50,6 +50,6 @@ I will be taking on this project on my own and will be the primary developer.
 
 [Final Project Assignment Schedule](https://github.com/cu-ecen-aeld/final-project-ojibreen/wiki/Final-Project-Assignment-Schedule)
 
-# Project Demo Video
+# Student Video Demo
 
-[Project Demo Wiki Page](https://github.com/cu-ecen-aeld/final-project-ojibreen/wiki/Final-Project-Demo-Video)
+[Student Project Demo Wiki Page](https://github.com/cu-ecen-aeld/final-project-ojibreen/wiki/Final-Project-Demo-Video)
